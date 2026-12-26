@@ -1,0 +1,2 @@
+# ideal-eureka
+Şehir
